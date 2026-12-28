@@ -10,15 +10,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		WuCXNEI8KmqqweBq2oqRJX3MGB4=
+		u2Gx3+lbZe+3RFIqb0r74sZPJGE=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		WzkWJmCq8b868WF/Fe3aVCCovKY=
+		0FW6n3SNJ6lbWXBmMzvNJdeuVSY=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		kPdx+cg8sYS4c+U70kALElMHM84=
+		s8aDFYpJx+DcwRwWtajQmCmD9gs=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -26,19 +26,19 @@
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		kPdx+cg8sYS4c+U70kALElMHM84=
+		s8aDFYpJx+DcwRwWtajQmCmD9gs=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		JZwVamnwz72Wf/86OHUDUlfCOo8=
+		mXrAAK8sug2c/Jaqp5tuUAi0Rss=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		WzkWJmCq8b868WF/Fe3aVCCovKY=
+		0FW6n3SNJ6lbWXBmMzvNJdeuVSY=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		1BnD75IILjkT/f8zeYCkZY6WWPg=
+		XswcvTipVyqzGSRpFwpgVFhwNfc=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		1BnD75IILjkT/f8zeYCkZY6WWPg=
+		XswcvTipVyqzGSRpFwpgVFhwNfc=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		iAk1RnvtJ+V6bAFOOl+fAXxemWQ=
+		Cg91VFY8L5wIMsIuomv1fUgJXEo=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -66,14 +66,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7DKCTKspbvTtM3/W3POeXSk7oZWL3IVUVh2Un7PXjik=
+			N9k71RMZJyiMtOcabUPIaOQ+5IvxW8W9MJZCBxv3+SI=
 			</data>
 		</dict>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Nw3YAPQenFiLxNRsSvB1vEjVIGP9P73lr8TZNHx1d9g=
+			bhYx30MfjfTaKT6GDPCKYGj1bP8z/+OyVA4A6ZyhsOU=
 			</data>
 		</dict>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -87,28 +87,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Nw3YAPQenFiLxNRsSvB1vEjVIGP9P73lr8TZNHx1d9g=
+			bhYx30MfjfTaKT6GDPCKYGj1bP8z/+OyVA4A6ZyhsOU=
 			</data>
 		</dict>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qYIgi3d9tC5tWC6AKM8ocHoBld5vhcZpQH9C7JcX8I8=
+			NrR0IeiSsIx50CR5wQOeZfzfYqrpqUPb0vnJLgCkuLo=
 			</data>
 		</dict>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7DKCTKspbvTtM3/W3POeXSk7oZWL3IVUVh2Un7PXjik=
+			N9k71RMZJyiMtOcabUPIaOQ+5IvxW8W9MJZCBxv3+SI=
 			</data>
 		</dict>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			THX2VxdUvq1f5sOGrNzVX7VQPYdgJK04zJgJ8Tieg7o=
+			j4J2fFhYECqEuZFYeVVABMhhwF+hxte3o4gLl3SZF10=
 			</data>
 		</dict>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -122,14 +122,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			THX2VxdUvq1f5sOGrNzVX7VQPYdgJK04zJgJ8Tieg7o=
+			j4J2fFhYECqEuZFYeVVABMhhwF+hxte3o4gLl3SZF10=
 			</data>
 		</dict>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xHui2n6Je8i4zwr5KMtZuP8S8Zz4UTS42BbLnlRy+5Q=
+			JotoEiXosZPjPgPdvR7eUXKIY8F3soDRH8uN2tI6uPE=
 			</data>
 		</dict>
 	</dict>

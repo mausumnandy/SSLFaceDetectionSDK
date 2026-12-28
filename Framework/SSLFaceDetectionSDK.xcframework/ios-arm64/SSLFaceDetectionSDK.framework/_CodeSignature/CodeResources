@@ -10,15 +10,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		fqFqlVwywAaJdafgdeylptkGGtg=
+		40qwUAIcaMyZTqs0oytaLi4Bc2E=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		htTcDBIBikDiz40xNBLOAEws0jI=
+		FVsdSuDvTKXR8ee2BXvEgKrIWNQ=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		K49PDR4FUP9ZGUkAR9VQTWOyy+Q=
+		UBBVrJLhxmcqQwt9ArztJ79IO+I=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -26,11 +26,11 @@
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		K49PDR4FUP9ZGUkAR9VQTWOyy+Q=
+		UBBVrJLhxmcqQwt9ArztJ79IO+I=
 		</data>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		TodNZeEHFRZkLHoDr9fIb43hzmA=
+		2g+PGMxarixVyHoAxqKO9sulaRo=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -46,14 +46,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EQeasQfSLnNxzFiJAg2D+MoBwqJiR9zHGLJ7E2+TU9k=
+			GDFVCK7seoq1bfh7d54tUuFFGTmcex44aRmC+2sCwJM=
 			</data>
 		</dict>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZIAwfPNCwOIQCkjl3ZMC+AwbNTgHkdI4vfmk7FdY5Z0=
+			T5Ygg58WnfayOo9MtndyvRDNPhMCKCXkuvpU84h11ck=
 			</data>
 		</dict>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -67,14 +67,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZIAwfPNCwOIQCkjl3ZMC+AwbNTgHkdI4vfmk7FdY5Z0=
+			T5Ygg58WnfayOo9MtndyvRDNPhMCKCXkuvpU84h11ck=
 			</data>
 		</dict>
 		<key>Modules/SSLFaceDetectionSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iHDJWLv4ftPL47IqKFEW5CHA6vcgVVT9jAFgdWW1VfE=
+			XuezcM90/hrDaHWLkdKx2xoQcZ9BjPgemM8xW1SG4Uo=
 			</data>
 		</dict>
 	</dict>

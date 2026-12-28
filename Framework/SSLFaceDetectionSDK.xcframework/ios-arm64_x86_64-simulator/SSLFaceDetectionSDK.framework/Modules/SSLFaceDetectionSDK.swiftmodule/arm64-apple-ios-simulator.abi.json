@@ -111,6 +111,30 @@
       },
       {
         "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "SSLFaceDetectionSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreVideo",
+        "printedName": "CoreVideo",
+        "declKind": "Import",
+        "moduleName": "SSLFaceDetectionSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Vision",
+        "printedName": "Vision",
+        "declKind": "Import",
+        "moduleName": "SSLFaceDetectionSDK"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -1963,30 +1987,58 @@
     {
       "filePath": "\/Users\/abusayed\/Documents\/iOS_project\/sslfacedetectionsdk\/SSLFaceDetectionSDK\/SSLFaceDetectionSDK\/FaceDetection\/FaceDetectionViewController.swift",
       "kind": "StringLiteral",
-      "offset": 7160,
+      "offset": 7437,
       "length": 18,
       "value": "\"video data queue\""
     },
     {
       "filePath": "\/Users\/abusayed\/Documents\/iOS_project\/sslfacedetectionsdk\/SSLFaceDetectionSDK\/SSLFaceDetectionSDK\/FaceDetection\/FaceDetectionViewController.swift",
       "kind": "Array",
-      "offset": 7229,
+      "offset": 7506,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/abusayed\/Documents\/iOS_project\/sslfacedetectionsdk\/SSLFaceDetectionSDK\/SSLFaceDetectionSDK\/FaceDetection\/FaceDetectionViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 7736,
+      "offset": 8013,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/abusayed\/Documents\/iOS_project\/sslfacedetectionsdk\/SSLFaceDetectionSDK\/SSLFaceDetectionSDK\/FaceDetection\/FaceDetectionViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 20995,
+      "offset": 21402,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/abusayed\/Documents\/iOS_project\/sslfacedetectionsdk\/SSLFaceDetectionSDK\/SSLFaceDetectionSDK\/FaceDetection\/TeethSmileDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 1348,
+      "length": 4,
+      "value": "0.88"
+    },
+    {
+      "filePath": "\/Users\/abusayed\/Documents\/iOS_project\/sslfacedetectionsdk\/SSLFaceDetectionSDK\/SSLFaceDetectionSDK\/FaceDetection\/TeethSmileDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 1395,
+      "length": 4,
+      "value": "0.08"
+    },
+    {
+      "filePath": "\/Users\/abusayed\/Documents\/iOS_project\/sslfacedetectionsdk\/SSLFaceDetectionSDK\/SSLFaceDetectionSDK\/FaceDetection\/TeethSmileDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 1442,
+      "length": 3,
+      "value": "0.2"
+    },
+    {
+      "filePath": "\/Users\/abusayed\/Documents\/iOS_project\/sslfacedetectionsdk\/SSLFaceDetectionSDK\/SSLFaceDetectionSDK\/FaceDetection\/TeethSmileDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 1782,
+      "length": 4,
+      "value": "0.55"
     },
     {
       "filePath": "\/Users\/abusayed\/Documents\/iOS_project\/sslfacedetectionsdk\/SSLFaceDetectionSDK\/SSLFaceDetectionSDK\/Util\/CGImage+FaceCrop.swift",
